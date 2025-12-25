@@ -1,16 +1,41 @@
-# daily_goal_progress_moni_app
+# Daily Goal Progress Monitor App
 
-A new Flutter project.
+A Flutter app to track daily goals and monitor progress step by step.
 
-## Getting Started
+This app helps users:
+- Create goals
+- Add steps for each goal
+- Mark steps as completed
+- Visually track daily progress
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+##  Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Add and manage daily goals
+- Step-based progress tracking
+- Progress calculation for each goal
+- Clean and simple UI
+- Local data storage (Hive)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+##  Tech Stack
+
+- Flutter
+- Dart
+- Hive (local database)
+
+---
+
+##  Getting Started
+
+### Prerequisites
+- Flutter SDK installed
+- Android Studio / VS Code
+- Android Emulator or physical device
+
+### Run the app
+```bash
+flutter pub get
+flutter run
